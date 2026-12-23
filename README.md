@@ -8,6 +8,7 @@ Exploratory data analysis of Zomato restaurant listings in Bangalore using Pytho
 - Is cost related to rating?
 - Which cuisines are most common?
 - Do restaurants with online ordering have higher ratings?
+- Which locations have the highest average rating?
 
 ## Data
 The raw file has 51,717 rows and 17 columns. The same restaurant appears in several listings, so I kept one row per name and address, which gives 12,499 restaurants. The dataset is not included in this repository because of its size.
