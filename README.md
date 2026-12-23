@@ -23,6 +23,8 @@ The raw file has 51,717 rows and 17 columns. The same restaurant appears in seve
 - Cost and rating have a weak positive correlation (about 0.33).
 - North Indian is the most common cuisine (5,035 restaurants).
 - Online ordering shows little difference in average rating (3.65 vs 3.59).
+- Restaurants with table booking average 4.11 vs 3.57 without it, though they are also costlier.
+- Lavelle Road has the highest average rating (4.07) among locations with at least 50 rated restaurants.
 
 ## Charts
 ![Top locations](charts/top_locations.png)
@@ -30,7 +32,8 @@ The raw file has 51,717 rows and 17 columns. The same restaurant appears in seve
 ![Cost vs rating](charts/cost_vs_rating.png)
 ![Top cuisines](charts/top_cuisines.png)
 ![Online order and rating](charts/online_order_rating.png)
-
+![Table booking and rating](charts/table_booking_rating.png)
+![Location ratings](charts/location_rating.png)
 ## How to run
 1. Run `pip install -r requirements.txt`
 2. Place `zomato.csv` inside a `data/` folder
