@@ -8,7 +8,7 @@ Exploratory data analysis of Zomato restaurant listings in Bangalore using Pytho
 - Is cost related to rating?
 - Which cuisines are most common?
 - Do restaurants with online ordering have higher ratings?
-- - Do restaurants with table booking have higher ratings?
+- Do restaurants with table booking have higher ratings?
 - Which locations have the highest average rating?
 
 ## Data
