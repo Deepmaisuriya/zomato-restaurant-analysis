@@ -36,6 +36,10 @@ The raw file has 51,717 rows and 17 columns. The same restaurant appears in seve
 ![Online order and rating](charts/online_order_rating.png)
 ![Table booking and rating](charts/table_booking_rating.png)
 ![Location ratings](charts/location_rating.png)
+
+## Dataset
+Download `zomato.csv` from [Zomato Bangalore Restaurants on Kaggle](https://www.kaggle.com/datasets/himanshupoddar/zomato-bangalore-restaurants) and place it inside a `data/` folder.
+
 ## How to run
 1. Run `pip install -r requirements.txt`
 2. Place `zomato.csv` inside a `data/` folder
